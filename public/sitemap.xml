@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  TECHORA is a frontend portfolio demo. Replace the placeholder domain below
+  with the real production origin before deploying, or regenerate this file.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://techora.example.com/</loc></url>
+  <url><loc>https://techora.example.com/shop</loc></url>
+  <url><loc>https://techora.example.com/smartphones</loc></url>
+  <url><loc>https://techora.example.com/laptops</loc></url>
+  <url><loc>https://techora.example.com/headphones</loc></url>
+  <url><loc>https://techora.example.com/smartwatches</loc></url>
+  <url><loc>https://techora.example.com/tablets</loc></url>
+  <url><loc>https://techora.example.com/accessories</loc></url>
+  <url><loc>https://techora.example.com/offers</loc></url>
+  <url><loc>https://techora.example.com/about</loc></url>
+  <url><loc>https://techora.example.com/contact</loc></url>
+</urlset>

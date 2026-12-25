@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand palette */
+  --color-primary: #2563eb;
+  --color-primary-hover: #1d4ed8;
+  --color-navy: #0b1220;
+  --color-surface: #101827;
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f8fafc;
+  --color-light-blue: #eff6ff;
+  --color-text: #111827;
+  --color-text-secondary: #64748b;
+  --color-border: #e2e8f0;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+    Roboto, sans-serif;
+
+  --shadow-soft: 0 1px 2px rgb(15 23 42 / 0.04), 0 8px 24px -12px rgb(15 23 42 / 0.12);
+  --shadow-card: 0 24px 48px -16px rgb(2 6 23 / 0.35);
+  --shadow-lift: 0 12px 32px -12px rgb(37 99 235 / 0.45);
+
+  --animate-float-slow: float-y 7s ease-in-out infinite;
+  --animate-float-slower: float-y 9s ease-in-out 1.2s infinite;
+  --animate-float-slowest: float-y 11s ease-in-out 2.4s infinite;
+  --animate-pulse-glow: pulse-glow 6s ease-in-out infinite;
+
+  @keyframes float-y {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-10px);
+    }
+  }
+
+  @keyframes pulse-glow {
+    0%,
+    100% {
+      opacity: 0.55;
+    }
+    50% {
+      opacity: 0.85;
+    }
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--color-primary);
+  color: #fff;
+}
+
+/* Typography polish — refined Inter rendering and editorial heading rhythm */
+body {
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: -0.015em;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+/* Consistent, visible keyboard focus across interactive elements */
+:where(a, button, input, [tabindex]):focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Dual range slider: only thumbs are interactive so both inputs can coexist */
+.shop-range {
+  pointer-events: none;
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+}
+.shop-range::-webkit-slider-thumb {
+  pointer-events: auto;
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+  box-shadow: 0 1px 4px rgb(15 23 42 / 0.25);
+  cursor: pointer;
+}
+.shop-range::-moz-range-thumb {
+  pointer-events: auto;
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #fff;
+  border: 2px solid var(--color-primary);
+  box-shadow: 0 1px 4px rgb(15 23 42 / 0.25);
+  cursor: pointer;
+}
+.shop-range:focus-visible {
+  outline: none;
+}
+.shop-range:focus-visible::-webkit-slider-thumb {
+  box-shadow: 0 0 0 4px rgb(37 99 235 / 0.25);
+}
+
+@utility container-x {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 80rem;
+  padding-inline: 1rem;
+
+  @media (min-width: 640px) {
+    padding-inline: 1.5rem;
+  }
+
+  @media (min-width: 1024px) {
+    padding-inline: 2rem;
+  }
+}

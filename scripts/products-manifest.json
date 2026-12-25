@@ -1,0 +1,103 @@
+{
+  "smartphones": [
+    {
+      "file": "/images/products/smartphones/smartphones-01.png",
+      "desc": "Realistic view of a black smartphone, curved glare, rounded edges, nearer PNG",
+      "width": 1023,
+      "height": 1761
+    },
+    {
+      "file": "/images/products/smartphones/smartphones-02.png",
+      "desc": "Realistic view of a black smartphone front, round home button, curved corners PNG",
+      "width": 2000,
+      "height": 2000
+    },
+    {
+      "file": "/images/products/smartphones/smartphones-03.png",
+      "desc": "Realistic view of a black smartphone front, teardrop notch at the top PNG",
+      "width": 750,
+      "height": 1516
+    },
+    {
+      "file": "/images/products/smartphones/smartphones-04.png",
+      "desc": "Realistic view of a dark blue smartphone at an angle, silver side, buttons PNG",
+      "width": 537,
+      "height": 724
+    },
+    {
+      "file": "/images/products/smartphones/smartphones-05.png",
+      "desc": "Realistic view of a black smartphone on a raised forearm, orange globe PNG",
+      "width": 826,
+      "height": 1403
+    }
+  ],
+  "laptops": [
+    {
+      "file": "/images/products/laptops/laptops-01.png",
+      "desc": "Realistic view of silver laptop with blank gray screen PNG",
+      "width": 1129,
+      "height": 751
+    },
+    {
+      "file": "/images/products/laptops/laptops-02.png",
+      "desc": "Realistic three dimensional black laptop angled from above PNG",
+      "width": 2353,
+      "height": 2593
+    },
+    {
+      "file": "/images/products/laptops/laptops-03.png",
+      "desc": "Realistic view of old dark laptop from front with black screen PNG",
+      "width": 2928,
+      "height": 2488
+    }
+  ],
+  "headphones": [
+    {
+      "file": "/images/products/headphones/headphones-01.png",
+      "desc": "Realistic view of black headphones facing forward, with glowing blue rings and a coiled cable PNG",
+      "width": 1024,
+      "height": 768
+    },
+    {
+      "file": "/images/products/headphones/headphones-02.png",
+      "desc": "Realistic view of silver and black headphones facing forward, with metal hinges PNG",
+      "width": 512,
+      "height": 512
+    },
+    {
+      "file": "/images/products/headphones/headphones-03.png",
+      "desc": "Realistic view of blue headphones facing forward, with padded ear cushions PNG",
+      "width": 512,
+      "height": 512
+    }
+  ],
+  "smartwatches": [],
+  "tablets": [
+    {
+      "file": "/images/products/tablets/tablets-01.png",
+      "desc": "Realistic view of a black Sony tablet lying at an angle, colorful light streaks, icons PNG",
+      "width": 1240,
+      "height": 840
+    },
+    {
+      "file": "/images/products/tablets/tablets-02.png",
+      "desc": "Realistic view of a black Sony tablet at an angle, colorful wave, silver side edge PNG",
+      "width": 1240,
+      "height": 840
+    }
+  ],
+  "accessories": [
+    {
+      "file": "/images/products/accessories/accessories-01.png",
+      "desc": "Realistic view of ivory keyboard from above with cable and numeric keypad PNG",
+      "width": 3110,
+      "height": 1873
+    },
+    {
+      "file": "/images/products/accessories/accessories-02.png",
+      "desc": "Realistic view of black German keyboard seen in perspective with fold out feet PNG",
+      "width": 1890,
+      "height": 2136
+    }
+  ]
+}
